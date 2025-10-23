@@ -42,9 +42,11 @@
             this.buttonok.TabIndex = 2;
             this.buttonok.Text = "ok";
             this.buttonok.UseVisualStyleBackColor = true;
+            this.buttonok.Click += new System.EventHandler(this.buttonok_Click);
             // 
             // textFileName
             // 
+            this.textFileName.Font = new System.Drawing.Font("MV Boli", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textFileName.Location = new System.Drawing.Point(12, 65);
             this.textFileName.Multiline = true;
             this.textFileName.Name = "textFileName";

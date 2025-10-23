@@ -12,9 +12,16 @@ namespace CreateTextFile
 {
     public partial class FrmFileName : Form
     {
+        public static string SetFileName;
         public FrmFileName()
         {
             InitializeComponent();
+        }
+
+        private void buttonok_Click(object sender, EventArgs e)
+        {
+            SetFileName = textFileName.Text + ".txt";
+            Close();
         }
     }
 }

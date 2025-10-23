@@ -34,6 +34,7 @@
             // 
             // textInput
             // 
+            this.textInput.Font = new System.Drawing.Font("MV Boli", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textInput.Location = new System.Drawing.Point(48, 32);
             this.textInput.Multiline = true;
             this.textInput.Name = "textInput";
