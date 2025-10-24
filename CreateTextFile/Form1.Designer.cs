@@ -34,8 +34,9 @@
             // 
             // textInput
             // 
+            this.textInput.BackColor = System.Drawing.SystemColors.HighlightText;
             this.textInput.Font = new System.Drawing.Font("MV Boli", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textInput.Location = new System.Drawing.Point(48, 32);
+            this.textInput.Location = new System.Drawing.Point(58, 35);
             this.textInput.Multiline = true;
             this.textInput.Name = "textInput";
             this.textInput.Size = new System.Drawing.Size(235, 66);
@@ -44,7 +45,7 @@
             // buttoncreate
             // 
             this.buttoncreate.Font = new System.Drawing.Font("MV Boli", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttoncreate.Location = new System.Drawing.Point(107, 142);
+            this.buttoncreate.Location = new System.Drawing.Point(105, 190);
             this.buttoncreate.Name = "buttoncreate";
             this.buttoncreate.Size = new System.Drawing.Size(115, 35);
             this.buttoncreate.TabIndex = 1;
@@ -56,9 +57,12 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(339, 226);
+            this.BackgroundImage = global::CreateTextFile.Properties.Resources.chikorita;
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.ClientSize = new System.Drawing.Size(374, 267);
             this.Controls.Add(this.buttoncreate);
             this.Controls.Add(this.textInput);
+            this.DoubleBuffered = true;
             this.Name = "FrmLab1";
             this.Text = "FrmLab1";
             this.ResumeLayout(false);

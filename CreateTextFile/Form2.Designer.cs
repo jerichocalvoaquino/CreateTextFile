@@ -36,7 +36,7 @@
             // buttonok
             // 
             this.buttonok.Font = new System.Drawing.Font("MV Boli", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonok.Location = new System.Drawing.Point(111, 109);
+            this.buttonok.Location = new System.Drawing.Point(116, 100);
             this.buttonok.Name = "buttonok";
             this.buttonok.Size = new System.Drawing.Size(114, 31);
             this.buttonok.TabIndex = 2;
@@ -47,7 +47,7 @@
             // textFileName
             // 
             this.textFileName.Font = new System.Drawing.Font("MV Boli", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textFileName.Location = new System.Drawing.Point(12, 65);
+            this.textFileName.Location = new System.Drawing.Point(12, 53);
             this.textFileName.Multiline = true;
             this.textFileName.Name = "textFileName";
             this.textFileName.Size = new System.Drawing.Size(315, 25);
@@ -67,10 +67,13 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackgroundImage = global::CreateTextFile.Properties.Resources.tumblr_da7b9651572f11da7181faebc37af7d4_7d5e0a60_400;
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
             this.ClientSize = new System.Drawing.Size(352, 161);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.textFileName);
             this.Controls.Add(this.buttonok);
+            this.DoubleBuffered = true;
             this.Name = "FrmFileName";
             this.Text = "FrmFileName";
             this.ResumeLayout(false);

@@ -17,10 +17,8 @@ namespace CreateTextFile
         {
             InitializeComponent();
         }
-
         private void button1_Click(object sender, EventArgs e)
         {
-
             FrmFileName frmFileName = new FrmFileName();
             frmFileName.ShowDialog();
             string getInput = textInput.Text;
